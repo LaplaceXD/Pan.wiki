@@ -1,4 +1,4 @@
-### Configure .envs
+# Configure .envs
 Before starting the two programs, create `.env` files on both the server and the client.
 
 - Environment variables for the front-end `.env`.
@@ -23,7 +23,7 @@ REDIS_PASSWORD=
 REDIS_PORT=
 ```
 
-### Running the program
+# Running the program
 Run the following scripts on two separate terminals.
 ```bash
 # Terminal 1
