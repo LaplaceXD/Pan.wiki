@@ -1,5 +1,3 @@
-# Setup
-
 ### Configure .envs
 Before starting the two programs, create `.env` files on both the server and the client.
 
