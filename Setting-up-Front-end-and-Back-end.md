@@ -3,12 +3,12 @@
 ### Configure .envs
 Before starting the two programs, create `.env` files on both the server and the client.
 
-Environment variables for the front-end `.env`.
+- Environment variables for the front-end `.env`.
 ```env
 VITE_SERVER_URL=
 ```
 
-Environment variables for the back-end `.env`.
+- Environment variables for the back-end `.env`.
 ```env
 DB_HOST=
 DB_USER=
